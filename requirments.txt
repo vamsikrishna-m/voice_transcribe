@@ -1,0 +1,14 @@
+# Minimal Requirements for ONNX-based Real-Time Subtitles
+# Works on Windows/Linux/Mac with CPU only!
+
+# Core ONNX ASR (includes onnxruntime automatically)
+onnx-asr>=0.2.0
+
+# Web server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+websockets==12.0
+
+# Audio/ML basics
+numpy>=1.21.0
+soundfile==0.12.1

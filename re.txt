@@ -1,0 +1,3 @@
+pip install nemo_toolkit[asr] fastapi uvicorn websockets soundfile numpy
+huggingface_hub
+pip install onnxruntime
